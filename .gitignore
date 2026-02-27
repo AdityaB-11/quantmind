@@ -1,0 +1,12 @@
+.env
+.chroma_db/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.venv/
+dist/
+*.egg-info/
+.ruff_cache/
+*.log
+dashboard_state.db
